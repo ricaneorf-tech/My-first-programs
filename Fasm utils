@@ -1,1 +1,7 @@
-
+macro clear reg{
+xor reg, reg
+}
+macro code arg1, arg2{
+mov rax, arg1
+mov rdi arg2
+}
